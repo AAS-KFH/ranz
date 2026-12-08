@@ -53,7 +53,7 @@ button,input,select{font:inherit;font-size:16px}
   <h1>عروضنا العقارية</h1>
   <p>أراضٍ وشقق وعمائر للبيع والإيجار في جدة والباحة والمخواة والرياض وغيرها. اختر العرض واطّلع على تفاصيله الرسمية، وتواصل معنا مباشرة.</p>
   <div class="lic"><span>رخصة فال للوساطة والتسويق <b dir="ltr">1200040559</b></span><span>رخصة فال لإدارة الأملاك <b dir="ltr">2200005262</b></span></div>
-  <div class="cta"><a class="btn" href="#offers">تصفّح العروض</a><a class="btn ghost" style="color:#fff;border-color:rgba(217,171,79,.5)" href="https://wa.me/966550135525">واتساب&nbsp;&nbsp;<span dir="ltr">0550135525</span></a></div>
+  <div class="cta"><a class="btn" href="#offers">تصفّح العروض</a><a class="btn ghost" style="color:#fff;border-color:rgba(217,171,79,.5)" href="#request">اطلب خدمة</a><a class="btn ghost" style="color:#fff;border-color:rgba(217,171,79,.5)" href="https://wa.me/966550135525">واتساب&nbsp;&nbsp;<span dir="ltr">0550135525</span></a></div>
 </section>
 
 <style>
@@ -93,6 +93,46 @@ html{scroll-padding-top:calc(var(--bh) + 80px)}
   <div class="count"><span id="cnt"></span> <span class="sample" id="smp"></span></div>
   <div class="grid" id="grid"></div>
 <style>
+.req{padding:clamp(32px,5vw,64px) max(5vw,16px);border-top:1px solid var(--line);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,48px);max-width:1240px}
+.req h2{font-size:clamp(26px,3.4vw,36px)}
+.req .lead{color:var(--mut);margin:8px 0 18px}
+.req ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.req li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+.req li b{color:var(--pri);display:block}
+.req li span{color:var(--mut);font-size:14px}
+.rf{background:var(--card);border:1px solid rgba(217,171,79,.45);border-radius:18px;padding:clamp(18px,3vw,28px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 14px}
+.rf .w{grid-column:1/-1}
+.rf label{display:block;margin-bottom:12px}
+.rf label>span{display:block;font-size:14px;color:var(--mut);margin-bottom:4px}
+.rf input,.rf select,.rf textarea{width:100%;min-height:46px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:var(--soft);color:var(--ink);font:inherit;font-size:16px}
+.rf textarea{min-height:100px;resize:vertical}
+#rmsg{font-size:14px;min-height:20px}#rmsg.er{color:#e5735f}#rmsg.ok{color:#7fc79a}
+.rf .btn{min-height:50px}
+@media(max-width:820px){.req{grid-template-columns:1fr}}
+@media(max-width:520px){.rf{grid-template-columns:1fr}}
+</style>
+<section class="req" id="request">
+  <div>
+    <h2>اطلب خدمة</h2>
+    <p class="lead">عبّ النموذج، ويوصلنا طلبك على واتساب ونتواصل معك.</p>
+    <ul>
+      <li><b>الوساطة والعقود</b><span>توثيق عقود الإيجار، والوساطة والتسويق، والعقود العقارية، وإدارة الأملاك، وتراخيص الإعلان، وتحديث الصكوك.</span></li>
+      <li><b>الخدمات الهندسية والبلدية</b><span>الرفع المساحي والكروكيات، والقرارات المساحية، ورخص البناء، والرسومات الهندسية، وشهادات الإشغال، والإشراف على المشاريع.</span></li>
+    </ul>
+    <p class="lead" style="margin-top:14px">وتلقى تفاصيل كل خدمة في قسم <a href="#services" style="color:var(--sand)">خدماتنا</a>.</p>
+  </div>
+  <form class="rf" id="rf" novalidate>
+    <label class="w"><span>الخدمة المطلوبة *</span><select id="r_svc"><option value="">اختر الخدمة</option></select></label>
+    <label><span>الاسم *</span><input id="r_name" autocomplete="name"></label>
+    <label><span>رقم الجوال *</span><input id="r_phone" type="tel" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="05xxxxxxxx"></label>
+    <label><span>المدينة *</span><input id="r_city"></label>
+    <label><span>نوع العقار *</span><select id="r_type"><option value="">—</option><option>أرض</option><option>شقة</option><option>بيت</option><option>دور</option><option>فيلا</option><option>عمارة</option><option>محل</option><option>أخرى</option></select></label>
+    <label class="w"><span>تفاصيل الطلب *</span><textarea id="r_det" placeholder="مثال: عندي شقة في حي المروة وأبي أوثّق عقد إيجارها"></textarea></label>
+    <div class="w" id="rmsg" role="status"></div>
+    <div class="w"><button class="btn" id="rsend" style="width:100%">إرسال الطلب عبر واتساب</button></div>
+  </form>
+</section>
+<style>
 .svc{background:var(--soft);border-top:1px solid var(--line);padding:clamp(32px,5vw,64px) max(5vw,16px)}
 .svc h2{font-size:clamp(26px,3.4vw,36px)}
 .svc>p{color:var(--mut);margin:8px 0 26px;max-width:60ch}
@@ -100,6 +140,7 @@ html{scroll-padding-top:calc(var(--bh) + 80px)}
 .sg div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
 .sg h3{font-size:17px;color:var(--pri);margin-bottom:4px}
 .sg p{margin:0;font-size:15px;color:var(--mut)}
+.sg .sgh{grid-column:1/-1;font-size:20px;color:var(--ink);margin:14px 0 0}.sg .sgh:first-child{margin-top:0}
 .foot{background:var(--pri2);border-top:2px solid var(--pri);color:#e8eef1;padding:32px max(5vw,16px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;font-size:15px}
 .foot h3{font-size:18px;margin-bottom:8px;color:#fff}
 .foot a{color:var(--sand);font-weight:700;text-decoration:none;white-space:nowrap}
@@ -107,7 +148,7 @@ html{scroll-padding-top:calc(var(--bh) + 80px)}
 </style>
   <section class="svc" id="services">
     <h2>خدماتنا</h2>
-    <p>نقدّم خدمات الوساطة والتسويق وإدارة الأملاك، ونتولى إجراءات منصة الهيئة العامة للعقار عنك.</p>
+    <p>نقدّم خدمات الوساطة والتسويق وإدارة الأملاك، والخدمات الهندسية والبلدية، ونتولى الإجراءات عنك في منصة الهيئة العامة للعقار ومنصة بلدي.</p>
     <div class="sg" id="sg"></div>
   </section>
   <footer class="foot">
@@ -264,27 +305,40 @@ legend{font-weight:700;color:var(--pri);padding:0 0 0 8px;font-size:15px}
   <div class="fb"><button class="btn" id="fsave">حفظ ونشر</button><button type="button" class="btn ghost" id="fcancel">إلغاء</button><span class="msg" id="fmsg" role="status"></span></div>
 </form></dialog>
 
-<script id="admcfg" type="application/json">{"user":"ranz702","iter":200000,"salt":"BjJzK4yYG0k4azJ3+psP3w==","tsalt":"Z5C66tR3DO+nZOVXl3FQdg==","hash":"AjYN6rEx0gfEJm3UJJpgmNqvUEqSiDBm2xth3blh5a4="}</script>
+<script id="admcfg" type="application/json">{"user":"ranz702","iter":200000,"salt":"vIB9zdW+6aekTWdJfONQFQ==","tsalt":"H+/OONNGxS4Fi9dmpqoGAQ==","hash":"qrpw5BKju5e8z2sD+s4l/k0zdkz4AUn7jJR8DKseywY="}</script>
 <script>
 {
 const $=s=>document.querySelector(s);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let D={phones:['0550135525','0508895085'],listings:[]},RAW=null;
 const SV=[
-['إدارة الأملاك','نتولى إدارة عقارك بالكامل: التأجير، التحصيل، متابعة المستأجرين والصيانة.'],
-['إبرام عقد وساطة مع مالك عقار','عقد مع المالك أو مالك المنفعة للتوسط في بيع عقاره أو تأجيره أو تسويقه.'],
-['إبرام عقد وساطة مع المشتري','نبحث لك عن العقار المناسب للشراء بموجب عقد وساطة موثّق.'],
-['إبرام عقد وساطة مع المستأجر','نبحث لك عن العقار المناسب للإيجار بموجب عقد وساطة موثّق.'],
-['إبرام عقد بين وسيط ووسيط','توثيق العلاقة بين الوسطاء بعقد وساطة فرعي مع الوسيط الأساسي.'],
-['إغلاق الصفقة للعقود بين الوسطاء','إتمام الصفقة العقارية بين الوسيط الأساسي والوسيط الفرعي.'],
-['إبرام عقد استشارات','عقد استشارة عقارية يحدد نطاق الاستشارة ومخرجاتها للمستفيد.'],
+['الوساطة والعقود',[
+['توثيق عقود الإيجار السكني والتجاري','توثيق عقد الإيجار إلكترونياً بين المؤجر والمستأجر.'],
+['الوساطة والتسويق العقاري','تسويق الأراضي والمباني والوصول للمشتري أو المستأجر المناسب.'],
+['عقود الوساطة والتسويق إلكترونياً','إنشاء عقود الوساطة والتسويق وتوثيقها في منصة الهيئة العامة للعقار.'],
 ['إبرام العقود العقارية','إنشاء العقود مع المالك أو المستأجر أو المشتري أو المستفيد من الاستشارة.'],
-['إصدار ترخيص إعلان عقاري','استخراج ترخيص الإعلان العقاري من منصة الهيئة العامة للعقار قبل نشر الإعلان.'],
+['إبرام عقد استشارات','عقد استشارة عقارية يحدد نطاق الاستشارة ومخرجاتها للمستفيد.'],
+['إغلاق الصفقة للعقود بين الوسيط والوسيط','إتمام الصفقة العقارية بين الوسيط الأساسي والوسيط الفرعي.'],
+['عقد إدارة أملاك','نتولى إدارة عقارك: التأجير والتحصيل ومتابعة المستأجرين والصيانة.'],
+['إصدار ترخيص إعلان عقاري','استخراج ترخيص الإعلان العقاري قبل نشر الإعلان.'],
 ['إصدار الرخص العقارية','مساعدة الأفراد والمنشآت في استخراج رخص فال بعد إتمام الدورات المتخصصة.'],
 ['تسجيل منشأة جديدة','تسجيل المنشأة كوسيط عقاري في منصة الهيئة وتعيين مديرها وموظفيها.'],
 ['طلب إقامة مزاد عقاري','تقديم طلب إقامة مزاد عقاري علني لبيع العقارات.'],
-['الوثائق غير الإلكترونية للملكية','إضافة وثائق الملكية غير الإلكترونية أو مالك المنفعة إلى المنصة.']];
-$('#sg').innerHTML=SV.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join('');
+['الوثائق غير الإلكترونية للملكية النظامية / مالك المنفعة','إضافة وثائق الملكية غير الإلكترونية إلى المنصة.'],
+['تحديث الصكوك','تحديث بيانات الصكوك العقارية.']]],
+['الخدمات الهندسية والبلدية',[
+['تنزيل الأراضي والرفع المساحي والكروكيات','تنزيل حدود الأرض على الطبيعة وإعداد الرفع المساحي والكروكي.'],
+['القرارات المساحية من منصة بلدي','إصدار القرارات المساحية وإنهاء إجراءاتها في منصة بلدي.'],
+['رخص البناء والترميم والهدم','إصدار رخص البناء والترميم والهدم.'],
+['الرسومات الهندسية','رسومات معمارية وإنشائية وكهربائية وميكانيكية وكفاءة الطاقة.'],
+['رسومات السلامة للدفاع المدني','إعداد مخططات السلامة المطلوبة من الدفاع المدني.'],
+['فرز ودمج الوحدات','فرز الوحدات العقارية ودمجها في منطقة الباحة.'],
+['إصدار شهادات الإشغال','استخراج شهادة الإشغال للمباني بعد اكتمالها.'],
+['مشهد كهرباء للأحمال','مشهد الأحمال الكهربائية لزيادة سعة العداد.'],
+['مقاول معتمد لإصدار رخص البناء','مقاول معتمد لدى الجهات لإصدار رخص البناء.'],
+['الإشراف ومتابعة المشاريع','الإشراف الهندسي ومتابعة تنفيذ المشاريع.']]]];
+$('#sg').innerHTML=SV.map(([g,L])=>`<h3 class="sgh">${g}</h3>`+L.map(([h,p])=>`<div><h3>${h}</h3><p>${p}</p></div>`).join('')).join('');
+$('#r_svc').innerHTML='<option value="">اختر الخدمة</option>'+SV.map(([g,L])=>`<optgroup label="${g}">`+L.map(([h])=>`<option>${h}</option>`).join('')+'</optgroup>').join('')+'<option>خدمة أخرى</option>';
 const fmt=n=>Number(n).toLocaleString('ar-SA');
 const COL={'فيلا':['#d9ab4f','#f3d27a'],'شقة':['#8fa3c7','#e8c370'],'أرض':['#b98b45','#e8c370'],'مكتب':['#7d8ba3','#f3d27a'],'محل':['#c79a5a','#f3d27a'],'دوبلكس':['#d9ab4f','#fff1c9'],'عمارة':['#c9a25e','#f3d27a'],'بيت':['#d9ab4f','#f3d27a'],'دور':['#b9945a','#f3d27a']};
 function pic(t,id,ar){
@@ -341,6 +395,23 @@ function open(x){
 }
 $('#xb').addEventListener('click',()=>$('#dlg').close());
 $('#dlg').addEventListener('click',e=>{if(e.target===$('#dlg'))$('#dlg').close();});
+
+$('#rf').addEventListener('submit',e=>{
+  e.preventDefault();const m=$('#rmsg'),g=id=>$('#r_'+id).value.trim();m.className='er';
+  if(!g('svc')){m.textContent='اختر الخدمة المطلوبة.';$('#r_svc').focus();return;}
+  if(!g('name')){m.textContent='اكتب اسمك.';$('#r_name').focus();return;}
+  const ph=g('phone').replace(/[^\d+]/g,'');if(ph.replace(/\D/g,'').length<9){m.textContent='اكتب رقم جوال صحيح.';$('#r_phone').focus();return;}
+  if(!g('city')){m.textContent='اكتب المدينة.';$('#r_city').focus();return;}
+  if(!g('type')){m.textContent='اختر نوع العقار.';$('#r_type').focus();return;}
+  if(!g('det')){m.textContent='اكتب تفاصيل الطلب.';$('#r_det').focus();return;}
+  const lines=['طلب خدمة من موقع رنز','الخدمة: '+g('svc'),'الاسم: '+g('name'),'الجوال: '+ph];
+  if(g('city'))lines.push('المدينة: '+g('city'));if(g('type'))lines.push('نوع العقار: '+g('type'));if(g('det'))lines.push('التفاصيل: '+g('det'));
+  const to=(D.phones&&D.phones[0]||'0550135525').replace(/\D/g,'').replace(/^0/,'966');
+  const url='https://wa.me/'+to+'?text='+encodeURIComponent(lines.join('\n'));
+  let w=null;try{w=window.open(url,'_blank');if(w)w.opener=null;}catch(_){}
+  if(!w)location.href=url;
+  m.className='ok';m.textContent='تم فتح واتساب. اضغط "إرسال" في المحادثة عشان يوصلنا طلبك.';
+});
 
 /* ================= admin panel ================= */
 const CFG=JSON.parse($('#admcfg').textContent);
