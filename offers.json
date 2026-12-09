@@ -403,7 +403,7 @@
    "district": "ضاحية جليل",
    "area": 0,
    "ppm": null,
-   "price": 18000,
+   "price": 20000,
    "per": "",
    "negotiable": true,
    "street": null,
@@ -423,5 +423,5 @@
    "note": ""
   }
  ],
- "updated": "2026-12-09T00:44:21.775Z"
+ "updated": "2026-12-09T00:45:30.365Z"
 }
