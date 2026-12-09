@@ -421,7 +421,37 @@
    "features": [],
    "extra": [],
    "note": ""
+  },
+  {
+   "num": 13,
+   "order": 13,
+   "visible": true,
+   "title": "شقتين للايجار",
+   "type": "شقق",
+   "purpose": "إيجار",
+   "city": "الطائف",
+   "district": "ضاحية جليل",
+   "area": 0,
+   "ppm": null,
+   "price": 18000,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": 0,
+   "plan": "",
+   "plot": "",
+   "beds": 4,
+   "baths": 2,
+   "contract": "",
+   "adLicense": "",
+   "phones": [],
+   "map": "https://maps.google.com/?q=21.371490,40.601700",
+   "desc": ": \n\n❗️شقتين دور ثاني للإيجار :\n🔺الطائف إسكان ضاحية جليل . \n🔹مميزات الشقة : \n• مدخلين .\n• ⁠4 غرف \n• ⁠صاله .\n• ⁠مطبخ .\n• ⁠2 دورات مياه .",
+   "features": [],
+   "extra": [],
+   "note": ""
   }
  ],
- "updated": "2026-12-09T00:45:50.973Z"
+ "updated": "2026-12-09T00:47:32.907Z"
 }
