@@ -589,7 +589,38 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 18,
+   "order": 18,
+   "visible": true,
+   "title": "بدروم بمدخل مستقل",
+   "type": "شقة",
+   "purpose": "إيجار",
+   "city": "الباحة",
+   "district": "مخطط شبرقة الجديد",
+   "area": 100,
+   "ppm": null,
+   "price": 18,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": 1,
+   "plan": "",
+   "plot": "",
+   "beds": 2,
+   "baths": 2,
+   "contract": "",
+   "adLicense": "",
+   "phones": [],
+   "map": "https://www.google.com/maps?q=20.130924224853516,41.39468002319336&z=17&hl=ar",
+   "desc": "بدروم \nغرفتين نوم \nمطبخ \nحمام \nصاله \nمدخل مستقل",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-10T22:11:54.765Z"
+ "updated": "2026-12-10T22:21:38.595Z"
 }
