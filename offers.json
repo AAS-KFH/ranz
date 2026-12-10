@@ -620,7 +620,38 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 19,
+   "order": 19,
+   "visible": true,
+   "title": "شقة",
+   "type": "شقة",
+   "purpose": "إيجار",
+   "city": "الباحة",
+   "district": "مخطط شبرقة الجديد",
+   "area": 180,
+   "ppm": null,
+   "price": 20000,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": 0,
+   "plan": "",
+   "plot": "",
+   "beds": null,
+   "baths": null,
+   "contract": "",
+   "adLicense": "",
+   "phones": [],
+   "map": "https://maps.app.goo.gl/kfrbroQGsY5smz6RA",
+   "desc": "غرفتين نوم\nمطبخ\nصاله كبيره \nمجلس كبير \nحمامين\nعداد كهرب مستقل \nمدخلين",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-10T22:21:38.595Z"
+ "updated": "2026-12-10T22:23:35.209Z"
 }
