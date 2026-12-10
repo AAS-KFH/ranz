@@ -521,7 +521,42 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 16,
+   "order": 16,
+   "visible": true,
+   "title": "شقة",
+   "type": "شقة",
+   "purpose": "إيجار",
+   "city": "الباحة",
+   "district": "قرية الربيـان",
+   "area": 110,
+   "ppm": null,
+   "price": 21000,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": 1,
+   "plan": "",
+   "plot": "",
+   "beds": 1,
+   "baths": 1,
+   "contract": "",
+   "adLicense": "",
+   "phones": [
+    "0545452016"
+   ],
+   "map": "https://maps.app.goo.gl/PCyGvALP4uZf8Fk67?g_st=iw",
+   "desc": "1 غرفة \n1 صاله \n1 دورت مياه \nومدخلين",
+   "features": [
+    "مصعد"
+   ],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-10T22:05:55.405Z"
+ "updated": "2026-12-10T22:08:11.509Z"
 }
