@@ -556,7 +556,40 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 17,
+   "order": 17,
+   "visible": true,
+   "title": "استديو",
+   "type": "شقة",
+   "purpose": "إيجار",
+   "city": "الباحة",
+   "district": "قرية الربيـان",
+   "area": 110,
+   "ppm": null,
+   "price": 30000,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": 1,
+   "plan": "",
+   "plot": "",
+   "beds": 1,
+   "baths": 1,
+   "contract": "",
+   "adLicense": "",
+   "phones": [],
+   "map": "https://maps.app.goo.gl/PCyGvALP4uZf8Fk67?g_st=iw",
+   "desc": "غرفة \nصاله \nدورة مياه \nمطبخ \nمدخل واحد",
+   "features": [
+    "مصعد"
+   ],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-10T22:08:11.509Z"
+ "updated": "2026-12-10T22:11:54.765Z"
 }
