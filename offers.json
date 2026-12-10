@@ -108,7 +108,11 @@
     "0550135525",
     "0508895085"
    ],
-   "extra": []
+   "extra": [],
+   "images": [
+    "images/3-photo.jpg",
+    "images/3-ad.jpg"
+   ]
   },
   {
    "num": 4,
@@ -141,7 +145,11 @@
     "0550135525",
     "0508895085"
    ],
-   "extra": []
+   "extra": [],
+   "images": [
+    "images/4-photo.jpg",
+    "images/4-ad.jpg"
+   ]
   },
   {
    "num": 5,
@@ -183,6 +191,10 @@
      "استخدام الأرض",
      "سكني"
     ]
+   ],
+   "images": [
+    "images/5-photo.jpg",
+    "images/5-ad.jpg"
    ]
   },
   {
@@ -216,7 +228,11 @@
     "0550135525",
     "0508895085"
    ],
-   "extra": []
+   "extra": [],
+   "images": [
+    "images/6-photo.jpg",
+    "images/6-ad.jpg"
+   ]
   },
   {
    "num": 7,
@@ -249,14 +265,18 @@
     "0550135525",
     "0508895085"
    ],
-   "extra": []
+   "extra": [],
+   "images": [
+    "images/7-photo.jpg",
+    "images/7-ad.jpg"
+   ]
   },
   {
    "num": 8,
    "order": 8,
    "visible": true,
-   "title": "أرض للبيع – حي الطيبات بالعقيق",
-   "type": "أرض",
+   "title": "دور للبيع – حي الطيبات بالعقيق",
+   "type": "دور",
    "purpose": "بيع",
    "city": "العقيق",
    "district": "حي الطيبات",
@@ -264,25 +284,29 @@
    "per": "",
    "negotiable": false,
    "area": 1193.16,
-   "ppm": 840,
+   "ppm": null,
    "street": 21.45,
    "face": "شرقية",
    "plan": "ب / ع / 449 المعدل",
    "plot": "124",
-   "beds": null,
+   "beds": 8,
    "baths": null,
-   "age": null,
+   "age": 0,
    "contract": "6200849675",
    "adLicense": "7200903586",
    "map": "https://maps.app.goo.gl/fthvSpKc4xDzy2tTA",
-   "desc": "أرض بمساحة 1193.16 م² في حي الطيبات بمحافظة العقيق، على شارع عرض 21.45 م بواجهة شرقية.",
+   "desc": "دور جديد للبيع بمساحة 1193.16 م² في حي الطيبات بمحافظة العقيق، يتكون من 8 غرف، على شارع عرض 21.45 م بواجهة شرقية.",
    "features": [],
    "note": "",
    "phones": [
     "0550135525",
     "0508895085"
    ],
-   "extra": []
+   "extra": [],
+   "images": [
+    "images/8-photo.jpg",
+    "images/8-ad.jpg"
+   ]
   },
   {
    "num": 9,
@@ -315,7 +339,11 @@
     "0550135525",
     "0508895085"
    ],
-   "extra": []
+   "extra": [],
+   "images": [
+    "images/9-photo.jpg",
+    "images/9-ad.jpg"
+   ]
   },
   {
    "num": 10,
@@ -348,7 +376,11 @@
     "0550135525",
     "0508895085"
    ],
-   "extra": []
+   "extra": [],
+   "images": [
+    "images/10-photo.jpg",
+    "images/10-ad.jpg"
+   ]
   },
   {
    "num": 11,
@@ -390,6 +422,10 @@
      "الدور",
      "الثاني"
     ]
+   ],
+   "images": [
+    "images/11-photo.jpg",
+    "images/11-ad.jpg"
    ]
   },
   {
