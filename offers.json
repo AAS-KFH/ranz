@@ -79,43 +79,6 @@
    "_imgs": []
   },
   {
-   "num": 7,
-   "order": 7,
-   "visible": true,
-   "title": "أرض سكنية للبيع – ضاحية نمار",
-   "type": "أرض",
-   "purpose": "بيع",
-   "city": "الرياض",
-   "district": "ضاحية نمار",
-   "price": 675000,
-   "per": "",
-   "negotiable": false,
-   "area": 562.5,
-   "ppm": 1200,
-   "street": 15,
-   "face": "شمالية",
-   "plan": "3020",
-   "plot": "139/1/2",
-   "beds": null,
-   "baths": null,
-   "age": null,
-   "contract": "6200685007",
-   "adLicense": "7200728568",
-   "map": "",
-   "desc": "أرض سكنية في ضاحية نمار بالرياض، على شارع عرض 15 م بواجهة شمالية.",
-   "features": [],
-   "note": "",
-   "phones": [
-    "0550135525",
-    "0508895085"
-   ],
-   "extra": [],
-   "images": [
-    "images/7-photo.jpg",
-    "images/7-ad.jpg"
-   ]
-  },
-  {
    "num": 8,
    "order": 8,
    "visible": true,
@@ -709,7 +672,41 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 7,
+   "order": 7,
+   "visible": true,
+   "title": "أرض سكنية للبيع – ضاحية نمار",
+   "type": "أرض",
+   "purpose": "بيع",
+   "city": "الرياض",
+   "district": "ضاحية نمار",
+   "area": 562.5,
+   "ppm": 1200,
+   "price": 675000,
+   "per": "",
+   "negotiable": false,
+   "street": 15,
+   "face": "شمالية",
+   "age": null,
+   "plan": "3020",
+   "plot": "139/1/2",
+   "beds": null,
+   "baths": null,
+   "contract": "6200685007",
+   "adLicense": "7200728568",
+   "phones": [
+    "0550135525",
+    "0508895085"
+   ],
+   "map": "",
+   "desc": "أرض سكنية في ضاحية نمار بالرياض، على شارع عرض 15 م بواجهة شمالية.",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:05:42.824Z"
+ "updated": "2026-12-11T00:05:53.289Z"
 }
