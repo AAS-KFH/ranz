@@ -79,43 +79,6 @@
    "_imgs": []
   },
   {
-   "num": 10,
-   "order": 10,
-   "visible": true,
-   "title": "أرض سكنية للبيع – المخواة",
-   "type": "أرض",
-   "purpose": "بيع",
-   "city": "المخواة",
-   "district": "حي سيال",
-   "price": 842738,
-   "per": "",
-   "negotiable": false,
-   "area": 1296.52,
-   "ppm": 650,
-   "street": 12,
-   "face": "جنوبية",
-   "plan": "ب / خ / 173 / المعدل",
-   "plot": "267",
-   "beds": null,
-   "baths": null,
-   "age": null,
-   "contract": "6200854293",
-   "adLicense": "7200910262",
-   "map": "https://maps.app.goo.gl/7rm8mWHbcA1L18HS9",
-   "desc": "أرض سكنية بمساحة 1296.52 م² بمحافظة المخواة، على شارع عرض 12 م بواجهة جنوبية.",
-   "features": [],
-   "note": "",
-   "phones": [
-    "0550135525",
-    "0508895085"
-   ],
-   "extra": [],
-   "images": [
-    "images/10-photo.jpg",
-    "images/10-ad.jpg"
-   ]
-  },
-  {
    "num": 11,
    "order": 11,
    "visible": true,
@@ -700,7 +663,41 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 10,
+   "order": 10,
+   "visible": true,
+   "title": "أرض سكنية للبيع – المخواة",
+   "type": "أرض",
+   "purpose": "بيع",
+   "city": "المخواة",
+   "district": "حي سيال",
+   "area": 1296.52,
+   "ppm": 650,
+   "price": 842738,
+   "per": "",
+   "negotiable": false,
+   "street": 12,
+   "face": "جنوبية",
+   "age": null,
+   "plan": "ب / خ / 173 / المعدل",
+   "plot": "267",
+   "beds": null,
+   "baths": null,
+   "contract": "6200854293",
+   "adLicense": "7200910262",
+   "phones": [
+    "0550135525",
+    "0508895085"
+   ],
+   "map": "https://maps.app.goo.gl/7rm8mWHbcA1L18HS9",
+   "desc": "أرض سكنية بمساحة 1296.52 م² بمحافظة المخواة، على شارع عرض 12 م بواجهة جنوبية.",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:06:13.767Z"
+ "updated": "2026-12-11T00:06:26.101Z"
 }
