@@ -75,7 +75,8 @@
     "0550135525",
     "0508895085"
    ],
-   "extra": []
+   "extra": [],
+   "_imgs": []
   },
   {
    "num": 3,
@@ -429,36 +430,6 @@
    ]
   },
   {
-   "num": 13,
-   "order": 13,
-   "visible": true,
-   "title": "شقتين للايجار",
-   "type": "شقق",
-   "purpose": "إيجار",
-   "city": "الطائف",
-   "district": "ضاحية جليل",
-   "area": 0,
-   "ppm": null,
-   "price": 18000,
-   "per": "",
-   "negotiable": true,
-   "street": null,
-   "face": "",
-   "age": 0,
-   "plan": "",
-   "plot": "",
-   "beds": 4,
-   "baths": 2,
-   "contract": "",
-   "adLicense": "",
-   "phones": [],
-   "map": "https://maps.google.com/?q=21.371490,40.601700",
-   "desc": ": \n\n❗️شقتين دور ثاني للإيجار :\n🔺الطائف إسكان ضاحية جليل . \n🔹مميزات الشقة : \n• مدخلين .\n• ⁠4 غرف \n• ⁠صاله .\n• ⁠مطبخ .\n• ⁠2 دورات مياه .",
-   "features": [],
-   "extra": [],
-   "note": ""
-  },
-  {
    "num": 12,
    "order": 12,
    "visible": true,
@@ -718,7 +689,38 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 13,
+   "order": 13,
+   "visible": true,
+   "title": "شقتين للايجار - ضاحية جليل - الطائف",
+   "type": "شقق",
+   "purpose": "إيجار",
+   "city": "الطائف",
+   "district": "ضاحية جليل",
+   "area": 0,
+   "ppm": null,
+   "price": 18000,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": 0,
+   "plan": "",
+   "plot": "",
+   "beds": 4,
+   "baths": 2,
+   "contract": "",
+   "adLicense": "",
+   "phones": [],
+   "map": "https://maps.google.com/?q=21.371490,40.601700",
+   "desc": ": \n\n❗️شقتين دور ثاني للإيجار :\n🔺الطائف إسكان ضاحية جليل . \n🔹مميزات الشقة : \n• مدخلين .\n• ⁠4 غرف \n• ⁠صاله .\n• ⁠مطبخ .\n• ⁠2 دورات مياه .",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-10T23:07:51.006Z"
+ "updated": "2026-12-11T00:00:57.752Z"
 }
