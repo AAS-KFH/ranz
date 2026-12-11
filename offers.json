@@ -79,43 +79,6 @@
    "_imgs": []
   },
   {
-   "num": 3,
-   "order": 3,
-   "visible": true,
-   "title": "أرض سكنية للبيع بالغتامية – شارع 25م",
-   "type": "أرض",
-   "purpose": "بيع",
-   "city": "الباحة",
-   "district": "مركز بيدة – الغتامية",
-   "price": 130680,
-   "per": "",
-   "negotiable": false,
-   "area": 594,
-   "ppm": 220,
-   "street": 25,
-   "face": "جنوبية",
-   "plan": "ب / ر / 69 / الغتامية",
-   "plot": "90",
-   "beds": null,
-   "baths": null,
-   "age": null,
-   "contract": "6200881332",
-   "adLicense": "7200961374",
-   "map": "",
-   "desc": "قطعة الأرض رقم 90 من المخطط ب / ر / 69 / الغتامية بمركز بيدة، على شارع عرض 25 م بواجهة جنوبية.",
-   "features": [],
-   "note": "",
-   "phones": [
-    "0550135525",
-    "0508895085"
-   ],
-   "extra": [],
-   "images": [
-    "images/3-photo.jpg",
-    "images/3-ad.jpg"
-   ]
-  },
-  {
    "num": 4,
    "order": 4,
    "visible": true,
@@ -718,7 +681,41 @@
    ],
    "note": "العربون غير مسترد",
    "images": []
+  },
+  {
+   "num": 3,
+   "order": 3,
+   "visible": true,
+   "title": "أرض سكنية للبيع بالغتامية – شارع 25م",
+   "type": "أرض",
+   "purpose": "بيع",
+   "city": "الباحة",
+   "district": "مركز بيدة – الغتامية",
+   "area": 594,
+   "ppm": 220,
+   "price": 130680,
+   "per": "",
+   "negotiable": false,
+   "street": 25,
+   "face": "جنوبية",
+   "age": null,
+   "plan": "ب / ر / 69 / الغتامية",
+   "plot": "90",
+   "beds": null,
+   "baths": null,
+   "contract": "6200881332",
+   "adLicense": "7200961374",
+   "phones": [
+    "0550135525",
+    "0508895085"
+   ],
+   "map": "",
+   "desc": "قطعة الأرض رقم 90 من المخطط ب / ر / 69 / الغتامية بمركز بيدة، على شارع عرض 25 م بواجهة جنوبية.",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:04:12.567Z"
+ "updated": "2026-12-11T00:05:14.650Z"
 }
