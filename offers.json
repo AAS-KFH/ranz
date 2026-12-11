@@ -79,43 +79,6 @@
    "_imgs": []
   },
   {
-   "num": 6,
-   "order": 6,
-   "visible": true,
-   "title": "أرض سكنية للبيع – بلجرشي",
-   "type": "أرض",
-   "purpose": "بيع",
-   "city": "بلجرشي",
-   "district": "حي العبادل والدهامشة",
-   "price": 189000,
-   "per": "",
-   "negotiable": false,
-   "area": 540,
-   "ppm": 350,
-   "street": 12,
-   "face": "غربية",
-   "plan": "175",
-   "plot": "137",
-   "beds": null,
-   "baths": null,
-   "age": null,
-   "contract": "6200907068",
-   "adLicense": "7200964149",
-   "map": "",
-   "desc": "أرض سكنية في حي العبادل والدهامشة بمحافظة بلجرشي، على شارع عرض 12 م بواجهة غربية.",
-   "features": [],
-   "note": "",
-   "phones": [
-    "0550135525",
-    "0508895085"
-   ],
-   "extra": [],
-   "images": [
-    "images/6-photo.jpg",
-    "images/6-ad.jpg"
-   ]
-  },
-  {
    "num": 7,
    "order": 7,
    "visible": true,
@@ -712,7 +675,41 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 6,
+   "order": 6,
+   "visible": true,
+   "title": "أرض سكنية للبيع – بلجرشي",
+   "type": "أرض",
+   "purpose": "بيع",
+   "city": "بلجرشي",
+   "district": "حي العبادل والدهامشة",
+   "area": 540,
+   "ppm": 350,
+   "price": 189000,
+   "per": "",
+   "negotiable": false,
+   "street": 12,
+   "face": "غربية",
+   "age": null,
+   "plan": "175",
+   "plot": "137",
+   "beds": null,
+   "baths": null,
+   "contract": "6200907068",
+   "adLicense": "7200964149",
+   "phones": [
+    "0550135525",
+    "0508895085"
+   ],
+   "map": "",
+   "desc": "أرض سكنية في حي العبادل والدهامشة بمحافظة بلجرشي، على شارع عرض 12 م بواجهة غربية.",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:05:23.918Z"
+ "updated": "2026-12-11T00:05:42.824Z"
 }
