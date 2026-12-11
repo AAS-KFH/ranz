@@ -79,43 +79,6 @@
    "_imgs": []
   },
   {
-   "num": 9,
-   "order": 9,
-   "visible": true,
-   "title": "أرض سكنية للبيع – ناوان",
-   "type": "أرض",
-   "purpose": "بيع",
-   "city": "المخواة",
-   "district": "ناوان",
-   "price": 148599,
-   "per": "",
-   "negotiable": false,
-   "area": 495.33,
-   "ppm": 300,
-   "street": 25,
-   "face": "شمالية",
-   "plan": "ب / خ / 551",
-   "plot": "696 / أ",
-   "beds": null,
-   "baths": null,
-   "age": null,
-   "contract": "6200875905",
-   "adLicense": "7200930814",
-   "map": "",
-   "desc": "أرض سكنية في ناوان بمحافظة المخواة، على شارع عرض 25 م بواجهة شمالية.",
-   "features": [],
-   "note": "",
-   "phones": [
-    "0550135525",
-    "0508895085"
-   ],
-   "extra": [],
-   "images": [
-    "images/9-photo.jpg",
-    "images/9-ad.jpg"
-   ]
-  },
-  {
    "num": 10,
    "order": 10,
    "visible": true,
@@ -703,7 +666,41 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 9,
+   "order": 9,
+   "visible": true,
+   "title": "أرض سكنية للبيع – ناوان",
+   "type": "أرض",
+   "purpose": "بيع",
+   "city": "المخواة",
+   "district": "ناوان",
+   "area": 495.33,
+   "ppm": 300,
+   "price": 148599,
+   "per": "",
+   "negotiable": false,
+   "street": 25,
+   "face": "شمالية",
+   "age": null,
+   "plan": "ب / خ / 551",
+   "plot": "696 / أ",
+   "beds": null,
+   "baths": null,
+   "contract": "6200875905",
+   "adLicense": "7200930814",
+   "phones": [
+    "0550135525",
+    "0508895085"
+   ],
+   "map": "",
+   "desc": "أرض سكنية في ناوان بمحافظة المخواة، على شارع عرض 25 م بواجهة شمالية.",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:06:04.066Z"
+ "updated": "2026-12-11T00:06:13.767Z"
 }
