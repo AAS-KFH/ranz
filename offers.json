@@ -79,43 +79,6 @@
    "_imgs": []
   },
   {
-   "num": 4,
-   "order": 4,
-   "visible": true,
-   "title": "أرض سكنية للبيع – مخطط شبرقة",
-   "type": "أرض",
-   "purpose": "بيع",
-   "city": "الباحة",
-   "district": "مخطط شبرقة",
-   "price": 222000,
-   "per": "",
-   "negotiable": false,
-   "area": 600,
-   "ppm": 370,
-   "street": 12,
-   "face": "شرقية",
-   "plan": "822 شبرقة",
-   "plot": "184",
-   "beds": null,
-   "baths": null,
-   "age": null,
-   "contract": "6200900633",
-   "adLicense": "7200961891",
-   "map": "",
-   "desc": "قطعة الأرض السكنية رقم 184 من المخطط رقم 822 شبرقة بمدينة الباحة (ب/ب/1264).",
-   "features": [],
-   "note": "",
-   "phones": [
-    "0550135525",
-    "0508895085"
-   ],
-   "extra": [],
-   "images": [
-    "images/4-photo.jpg",
-    "images/4-ad.jpg"
-   ]
-  },
-  {
    "num": 6,
    "order": 6,
    "visible": true,
@@ -715,7 +678,41 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 4,
+   "order": 4,
+   "visible": true,
+   "title": "أرض سكنية للبيع – مخطط شبرقة",
+   "type": "أرض",
+   "purpose": "بيع",
+   "city": "الباحة",
+   "district": "مخطط شبرقة",
+   "area": 600,
+   "ppm": 370,
+   "price": 222000,
+   "per": "",
+   "negotiable": false,
+   "street": 12,
+   "face": "شرقية",
+   "age": null,
+   "plan": "822 شبرقة",
+   "plot": "184",
+   "beds": null,
+   "baths": null,
+   "contract": "6200900633",
+   "adLicense": "7200961891",
+   "phones": [
+    "0550135525",
+    "0508895085"
+   ],
+   "map": "",
+   "desc": "قطعة الأرض السكنية رقم 184 من المخطط رقم 822 شبرقة بمدينة الباحة (ب/ب/1264).",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:05:14.650Z"
+ "updated": "2026-12-11T00:05:23.918Z"
 }
