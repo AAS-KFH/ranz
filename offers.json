@@ -79,43 +79,6 @@
    "_imgs": []
   },
   {
-   "num": 8,
-   "order": 8,
-   "visible": true,
-   "title": "دور للبيع – حي الطيبات بالعقيق",
-   "type": "دور",
-   "purpose": "بيع",
-   "city": "العقيق",
-   "district": "حي الطيبات",
-   "price": 1002254.4,
-   "per": "",
-   "negotiable": false,
-   "area": 1193.16,
-   "ppm": null,
-   "street": 21.45,
-   "face": "شرقية",
-   "plan": "ب / ع / 449 المعدل",
-   "plot": "124",
-   "beds": 8,
-   "baths": null,
-   "age": 0,
-   "contract": "6200849675",
-   "adLicense": "7200903586",
-   "map": "https://maps.app.goo.gl/fthvSpKc4xDzy2tTA",
-   "desc": "دور جديد للبيع بمساحة 1193.16 م² في حي الطيبات بمحافظة العقيق، يتكون من 8 غرف، على شارع عرض 21.45 م بواجهة شرقية.",
-   "features": [],
-   "note": "",
-   "phones": [
-    "0550135525",
-    "0508895085"
-   ],
-   "extra": [],
-   "images": [
-    "images/8-photo.jpg",
-    "images/8-ad.jpg"
-   ]
-  },
-  {
    "num": 9,
    "order": 9,
    "visible": true,
@@ -706,7 +669,41 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 8,
+   "order": 8,
+   "visible": true,
+   "title": "دور للبيع – حي الطيبات بالعقيق",
+   "type": "دور",
+   "purpose": "بيع",
+   "city": "العقيق",
+   "district": "حي الطيبات",
+   "area": 1193.16,
+   "ppm": null,
+   "price": 1002254.4,
+   "per": "",
+   "negotiable": false,
+   "street": 21.45,
+   "face": "شرقية",
+   "age": 0,
+   "plan": "ب / ع / 449 المعدل",
+   "plot": "124",
+   "beds": 8,
+   "baths": null,
+   "contract": "6200849675",
+   "adLicense": "7200903586",
+   "phones": [
+    "0550135525",
+    "0508895085"
+   ],
+   "map": "https://maps.app.goo.gl/fthvSpKc4xDzy2tTA",
+   "desc": "دور جديد للبيع بمساحة 1193.16 م² في حي الطيبات بمحافظة العقيق، يتكون من 8 غرف، على شارع عرض 21.45 م بواجهة شرقية.",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:05:53.289Z"
+ "updated": "2026-12-11T00:06:04.066Z"
 }
