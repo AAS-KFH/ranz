@@ -460,41 +460,6 @@
    "note": ""
   },
   {
-   "num": 14,
-   "order": 14,
-   "visible": true,
-   "title": "شقة",
-   "type": "شقة",
-   "purpose": "إيجار",
-   "city": "الباحة",
-   "district": "قرية الربيـان",
-   "area": 175,
-   "ppm": null,
-   "price": 30000,
-   "per": "",
-   "negotiable": true,
-   "street": null,
-   "face": "",
-   "age": 1,
-   "plan": "",
-   "plot": "",
-   "beds": 4,
-   "baths": 3,
-   "contract": "",
-   "adLicense": "",
-   "phones": [
-    "0545452016"
-   ],
-   "map": "https://maps.app.goo.gl/PCyGvALP4uZf8Fk67?g_st=iw",
-   "desc": "مكونات الشقة \n4 غرف \n3 دورات مياة \nالايجار سنوي 30000 شامل كهربة و مويه",
-   "features": [
-    "مصعد"
-   ],
-   "extra": [],
-   "note": "",
-   "images": []
-  },
-  {
    "num": 19,
    "order": 19,
    "visible": true,
@@ -720,7 +685,42 @@
    "extra": [],
    "note": "",
    "images": []
+  },
+  {
+   "num": 14,
+   "order": 14,
+   "visible": true,
+   "title": "شقة - الباحة - قرية الربيان",
+   "type": "شقة",
+   "purpose": "إيجار",
+   "city": "الباحة",
+   "district": "قرية الربيـان",
+   "area": 175,
+   "ppm": null,
+   "price": 30000,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": 1,
+   "plan": "",
+   "plot": "",
+   "beds": 4,
+   "baths": 3,
+   "contract": "",
+   "adLicense": "",
+   "phones": [
+    "0545452016"
+   ],
+   "map": "https://maps.app.goo.gl/PCyGvALP4uZf8Fk67?g_st=iw",
+   "desc": "مكونات الشقة \n4 غرف \n3 دورات مياة \nالايجار سنوي 30000 شامل كهربة و مويه",
+   "features": [
+    "مصعد"
+   ],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:01:49.985Z"
+ "updated": "2026-12-11T00:02:10.574Z"
 }
