@@ -694,7 +694,40 @@
    ],
    "note": "",
    "images": []
+  },
+  {
+   "num": 21,
+   "order": 21,
+   "visible": true,
+   "title": "شقق للايجار",
+   "type": "شقة",
+   "purpose": "إيجار",
+   "city": "الباحة",
+   "district": "قرية الوهدة",
+   "area": 120,
+   "ppm": null,
+   "price": null,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": null,
+   "plan": "",
+   "plot": "",
+   "beds": null,
+   "baths": null,
+   "contract": "",
+   "adLicense": "",
+   "phones": [],
+   "map": "https://maps.app.goo.gl/awLbniPnZBtucRJD8",
+   "desc": "غرفتين نوم ودورتين مياه ومطبخ \nوصاله كبيرة  ومجلس مستقل ومدخلين \n و كل الفتحات والمطبخ راكب",
+   "features": [
+    "غاز مركزي"
+   ],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-11T00:06:34.753Z"
+ "updated": "2026-12-24T21:18:48.071Z"
 }
