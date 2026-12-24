@@ -706,7 +706,7 @@
    "district": "قرية الوهدة",
    "area": 120,
    "ppm": null,
-   "price": null,
+   "price": 20000,
    "per": "",
    "negotiable": true,
    "street": null,
@@ -714,20 +714,35 @@
    "age": null,
    "plan": "",
    "plot": "",
-   "beds": null,
-   "baths": null,
+   "beds": 3,
+   "baths": 2,
    "contract": "",
    "adLicense": "",
    "phones": [],
    "map": "https://maps.app.goo.gl/awLbniPnZBtucRJD8",
-   "desc": "غرفتين نوم ودورتين مياه ومطبخ \nوصاله كبيرة  ومجلس مستقل ومدخلين \n و كل الفتحات والمطبخ راكب",
+   "desc": "غرفتين نوم ودورتين مياه \nوصاله كبيرة  ومجلس مستقل ومدخلين \nكل دور شقة مستقلة",
    "features": [
-    "غاز مركزي"
+    "غاز مركزي مجاناً - مكيفات راكبه جديدة - المطبخ راكب - الكهرب و الماء مستقل لكل شقة"
    ],
    "extra": [],
-   "note": "",
-   "images": []
+   "note": "الدفع اما سنوي كل 6 اشهر او شهري",
+   "images": [
+    "images/21-my22jnsidxkp.jpg",
+    "images/21-my22jpixhpnb.jpg",
+    "images/21-my22jr33zg12.jpg",
+    "images/21-my22jsdrgtwz.jpg",
+    "images/21-my22jto0icay.jpg",
+    "images/21-my22jv4thl8t.jpg",
+    "images/21-my22jw9m2w42.jpg",
+    "images/21-my22jxlltt2x.jpg",
+    "images/21-my22jz8zfh68.jpg",
+    "images/21-my22k0nud03c.jpg",
+    "images/21-my22k1w2rk0s.jpg",
+    "images/21-my22k3qtnnnp.jpg",
+    "images/21-my22k5dq5lfq.jpg",
+    "images/21-my22k6x5ux65.jpg"
+   ]
   }
  ],
- "updated": "2026-12-24T21:18:48.071Z"
+ "updated": "2026-12-24T21:24:05.256Z"
 }
