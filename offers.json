@@ -743,7 +743,39 @@
     "images/21-my22k5dq5lfq.jpg",
     "images/21-my22k6x5ux65.jpg"
    ]
+  },
+  {
+   "num": 22,
+   "added": "2026-12-29",
+   "order": 22,
+   "visible": true,
+   "title": "شقة للايجار - الباحة - قرية الرومي",
+   "type": "شقة",
+   "purpose": "إيجار",
+   "city": "الباحة",
+   "district": "الرومي",
+   "area": 155,
+   "ppm": null,
+   "price": 27000,
+   "per": "",
+   "negotiable": true,
+   "street": null,
+   "face": "",
+   "age": null,
+   "plan": "",
+   "plot": "",
+   "beds": 4,
+   "baths": 3,
+   "contract": "",
+   "adLicense": "",
+   "phones": [],
+   "map": "https://maps.app.goo.gl/yiFTmtuyoyw1XN94A",
+   "desc": "✨ مواصفات الشقة:\n🔹 4 غرف واسعة.\n🔹 3 دورات مياه.\n🔹 مدخلان مستقلان.\n🔹 تقع في الدور الثاني.",
+   "features": [],
+   "extra": [],
+   "note": "",
+   "images": []
   }
  ],
- "updated": "2026-12-28T22:02:50.229Z"
+ "updated": "2026-12-29T12:51:35.385Z"
 }
