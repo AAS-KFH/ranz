@@ -117,6 +117,9 @@ def main():
                    key=lambda o: o["num"])
 
     sent = False
+    if not ready:  # نُشرت كل العروض: ابدأ الدورة من جديد
+        ready = sorted((o for o in visible if o["num"] not in skipped), key=lambda o: o["num"])
+        state["offers"] = []
     if ready:  # عرض واحد في كل تشغيل حتى لا تنزعج القناة
         send_offer(ready[0], data.get("phones") or [])
         state["offers"].append(ready[0]["num"])
